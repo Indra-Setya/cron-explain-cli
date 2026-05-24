@@ -1,0 +1,27 @@
+{
+  "name": "cron-explain-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency cron expression explainer (English & Indonesian) and next-run schedule simulator",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "cron-explain": "./bin/cron-explain.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "cron",
+    "crontab",
+    "scheduler",
+    "cli",
+    "devops",
+    "indonesian",
+    "parser"
+  ],
+  "author": "Indra Setya Ari Irawan <irwanblora286@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
